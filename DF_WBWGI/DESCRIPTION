@@ -1,0 +1,21 @@
+Package: DFWBWGI
+Type: Package
+Title: World Bank World Governance Indicator Shiny Application
+Version: 0.1.0
+Authors@R: person("Rara", "Soro", email = "raras@spc.int", role = c("aut", "cre"))
+Description: A Shiny application for the downloading and processing of the World Bank World Governance Indicator.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    shiny,
+    dplyr,
+    tidyr,
+    lubridate,
+    readr,
+    readxl,
+    DT,
+    tibble
+Suggests:
+    remotes
+RoxygenNote: 7.3.2
